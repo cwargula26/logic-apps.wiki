@@ -17,3 +17,4 @@ I'd love to say that Logic Apps are for everyone, but that's probably not 100% a
 By trade I'm a developer. Currently I manage a team of developers working in the Microsoft stack. One of the projects that I'm working on is building out a platform for integrating systems. Our approach has been to use PaaS solutions as much as possible and only 'write code' when needed. This means we're doing a lot with Logic Apps. We have come across many challenges and didn't see many people writing about this yet, so I thought I'd put some of these issues together in the hopes that it would help other people starting out like we have.
 
 # Table of Contents
+[1. Start Here](http://www.google.com)
